@@ -1,0 +1,22 @@
+{
+  "name": "@araute/cli",
+  "version": "0.1.0",
+  "description": "Small local development CLI for testing Araute payments and webhooks.",
+  "type": "module",
+  "bin": {
+    "araute": "./src/index.ts"
+  },
+  "scripts": {
+    "dev": "bun run src/index.ts",
+    "check": "tsc -p tsconfig.json",
+    "test": "bun test"
+  },
+  "dependencies": {
+    "@araute/sdk": "file:../sdks/ts",
+    "commander": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.0",
+    "typescript": "^5.9.2"
+  }
+}
